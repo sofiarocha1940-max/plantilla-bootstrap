@@ -1,5 +1,11 @@
 .img-carrusel{
     width: 100%;
-    height: 100vh;
+    height: 90vh;
+    object-fit: cover;
+    
+}
 
+.text-intro{
+    display: flex;
+    flex-direction: row;
 }
